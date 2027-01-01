@@ -3,7 +3,7 @@
 **M.S. in Data Science Graduate at University of Michigan-Flint** *(Dec 2026)*  
 Graduate Research Assistant focused on Data Engineering, Clinical Machine Learning, and scalable data pipelines. Open to entry-level Data Engineer, Data Scientist, and Data Analyst roles.
 
-📄 **[View My Resume]()** | 💼 **[LinkedIn](https://www.linkedin.com/in/merve-filiz-baker-a196b1174/)** | 📫 **[Email Me](mailto:merve.filizbaker@gmail.com)**
+📄 **[View My Resume](./Merve_FB_resume.pdf)** | 💼 **[LinkedIn](https://www.linkedin.com/in/merve-filiz-baker-a196b1174/)** | 📫 **[Email Me](mailto:merve.filizbaker@gmail.com)**
 
 ---
 
